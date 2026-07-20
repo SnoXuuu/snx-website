@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.bolt",
+    "\\public",
+    "\\src",
+    "\\src\\components",
+    "\\src\\pages",
+    "\\supabase",
+    "\\supabase\\migrations"
+  ],
+  "SelectedNode": "\\src\\components\\Footer.tsx",
+  "PreviewInSolutionExplorer": false
+}
