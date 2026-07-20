@@ -223,7 +223,7 @@ function Bento() {
                 &lt;50<span className="text-lg text-white/50">ms</span>
               </div>
               <p className="mt-2 text-sm text-white/55">
-                Średnia latencja komend dzięki edge-hostingowi i optymalizacji shardingu.
+                Średnia latencja komend dzięki doskonałej optymalizacji.
               </p>
               <div className="mt-5 flex items-center gap-2 text-xs text-emerald-300">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
@@ -304,7 +304,7 @@ function Portfolio() {
               wyglądają.
             </>
           }
-          description="Wybrane realizacje wdrożone dla społeczności, marek i twórców. Każdy bot to autorski kod i support"
+                  description="Realizacje dla społeczności, marek i twórców. Każdy bot to autorski kod, dedykowana architektura i pełny support."
         />
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2">
@@ -371,9 +371,9 @@ const plans = [
     price: '149 zł',
     period: '/ jednorazowo',
     desc: 'Idealny dla małych serwerów, które potrzebują solidnej podstawy.',
-    features: [
+        features: [
+      'Solidna baza pod przyszłe rozbudowy',
       '2 moduły o podstawowej funkcjonalności (np. moderacja / ekonomia / lvl / reaction roles)',
-      'Konfiguracja slash commands',
       'Konfiguracja i wdrożenie na Twoim serwerze',
       'Podstawowy system logów',
       '3 dni wsparcia powdrożeniowego',
@@ -386,7 +386,8 @@ const plans = [
     price: '349 zł',
     period: '/ projekt',
     desc: 'Dla społeczności, które chcą skalować i integrować boty z zewnętrznymi systemami.',
-    features: [
+      features: [
+      'Wszystko, co w pakiecie Basic',
       'Do 3 modułów autorskich + 2 podstawowe',
       'Konfiguracja slash commands',
       'Integracje API',
