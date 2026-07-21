@@ -7,7 +7,6 @@ import Logo from './Logo';
 const links = [
   { to: '/#funkcje', label: 'Funkcje' },
   { to: '/#cennik', label: 'Cennik' },
-  { to: '/#portfolio', label: 'Portfolio' },
   { to: '/o-nas', label: 'O nas' },
   { to: '/realizacje', label: 'Realizacje' },
 ];

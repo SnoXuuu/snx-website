@@ -374,9 +374,10 @@ const plans = [
         features: [
       'Solidna baza pod przyszłe rozbudowy',
       '2 moduły o podstawowej funkcjonalności (np. moderacja / ekonomia / lvl / reaction roles)',
+      '1 moduł autorski',
       'Konfiguracja i wdrożenie na Twoim serwerze',
       'Podstawowy system logów',
-      '3 dni wsparcia powdrożeniowego',
+      'Darmowe drobne korekty (48h)',
     ],
     cta: 'Wybierz Basic',
     highlight: false,
@@ -493,7 +494,7 @@ function Pricing() {
         </div>
 
         <p className="mt-8 text-center text-xs text-white/40">
-          Wszystkie ceny netto.
+          Ceny pakietów ostateczne. W razie rozbudowy, cena za moduł/funkcję do ustalenia.
         </p>
       </div>
     </section>
