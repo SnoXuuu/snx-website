@@ -19,9 +19,13 @@ const moduleOptions = [
   'Moderacja',
   'Tickety',
   'Ekonomia',
-  'Płatności (Stripe/Crypto)',
+  'LVL System',
+  'Giveaways',
+  'Auto mod',
+  'Partnerships',
+  'Reaction role',
   'Integracje API',
-  'Dashboard web',
+  'Starboard',
   'Custom slash commands',
   'Custom funkcja',
 ];
@@ -109,7 +113,7 @@ export default function Contact() {
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
                   <label className="mb-1.5 block text-xs font-medium text-white/60">
-                    Imię i nazwisko *
+                    Imię*
                   </label>
                   <input
                     required
@@ -134,7 +138,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <label className="mb-1.5 block text-xs font-medium text-white/60">
-                    Discord (opcjonalnie)
+                    Discord (w celu kontaktu)*
                   </label>
                   <input
                     value={form.discord_handle}

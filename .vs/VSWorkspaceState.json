@@ -5,10 +5,11 @@
     "\\public",
     "\\src",
     "\\src\\components",
+    "\\src\\lib",
     "\\src\\pages",
     "\\supabase",
     "\\supabase\\migrations"
   ],
-  "SelectedNode": "\\src\\pages\\Home.tsx",
+  "SelectedNode": "\\src\\pages\\Contact.tsx",
   "PreviewInSolutionExplorer": false
 }

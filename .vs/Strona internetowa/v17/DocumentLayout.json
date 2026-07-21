@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\there\\Desktop\\Strona internetowa\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Home.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Home.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Realizations.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Realizations.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Contact.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Contact.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\Footer.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
@@ -19,20 +15,48 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Navbar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\Logo.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Logo.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\lib\\supabase.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\lib\\supabase.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Home.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Home.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\vite-env.d.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\vite-env.d.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\.bolt\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.bolt\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Realizations.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Realizations.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Contact.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Contact.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\About.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\About.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\Logo.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Logo.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\AmbientBackground.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
@@ -57,14 +81,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\TiltCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\TiltCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\there\\Desktop\\Strona internetowa\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -74,7 +90,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -82,7 +98,55 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
+              "Title": "supabase.ts",
+              "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\lib\\supabase.ts",
+              "RelativeDocumentMoniker": "src\\lib\\supabase.ts",
+              "ToolTip": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\lib\\supabase.ts",
+              "RelativeToolTip": "src\\lib\\supabase.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-07-20T17:39:29.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\index.css",
+              "RelativeDocumentMoniker": "src\\index.css",
+              "ToolTip": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\index.css",
+              "RelativeToolTip": "src\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-20T16:46:56.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "vite-env.d.ts",
+              "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\vite-env.d.ts",
+              "RelativeDocumentMoniker": "src\\vite-env.d.ts",
+              "ToolTip": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\vite-env.d.ts",
+              "RelativeToolTip": "src\\vite-env.d.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-07-20T16:46:53.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "config.json",
+              "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\.bolt\\config.json",
+              "RelativeDocumentMoniker": ".bolt\\config.json",
+              "ToolTip": "C:\\Users\\there\\Desktop\\Strona internetowa\\.bolt\\config.json",
+              "RelativeToolTip": ".bolt\\config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-20T16:46:40.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "Realizations.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Realizations.tsx",
               "RelativeDocumentMoniker": "src\\pages\\Realizations.tsx",
@@ -90,25 +154,23 @@
               "RelativeToolTip": "src\\pages\\Realizations.tsx",
               "ViewState": "AgIAAAMAAAAAAAAAAAASwCMAAAC+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-07-20T11:09:13.909Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-20T11:09:13.909Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Home.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Home.tsx",
               "RelativeDocumentMoniker": "src\\pages\\Home.tsx",
               "ToolTip": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Home.tsx",
               "RelativeToolTip": "src\\pages\\Home.tsx",
-              "ViewState": "AgIAAG4BAAAAAAAAAAAEwHcBAABhAAAAAAAAAA==",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAEwJIAAABmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-07-20T10:45:13.455Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-20T10:45:13.455Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 13,
               "Title": "About.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\About.tsx",
               "RelativeDocumentMoniker": "src\\pages\\About.tsx",
@@ -120,19 +182,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "Contact.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Contact.tsx",
               "RelativeDocumentMoniker": "src\\pages\\Contact.tsx",
               "ToolTip": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\pages\\Contact.tsx",
               "RelativeToolTip": "src\\pages\\Contact.tsx",
-              "ViewState": "AgIAAFYAAAAAAAAAAAASwHUAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAG0AAAAAAAAAAAASwJkAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-07-20T10:42:22.645Z"
+              "WhenOpened": "2026-07-20T10:42:22.645Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "AmbientBackground.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\AmbientBackground.tsx",
               "RelativeDocumentMoniker": "src\\components\\AmbientBackground.tsx",
@@ -144,7 +207,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "CustomCursor.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\CustomCursor.tsx",
               "RelativeDocumentMoniker": "src\\components\\CustomCursor.tsx",
@@ -156,7 +219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
               "Title": "Logo.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\Logo.tsx",
               "RelativeDocumentMoniker": "src\\components\\Logo.tsx",
@@ -168,7 +231,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "ParticleCanvas.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\ParticleCanvas.tsx",
               "RelativeDocumentMoniker": "src\\components\\ParticleCanvas.tsx",
@@ -180,7 +243,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "SectionHeading.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\SectionHeading.tsx",
               "RelativeDocumentMoniker": "src\\components\\SectionHeading.tsx",
@@ -192,7 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "StatusPill.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\StatusPill.tsx",
               "RelativeDocumentMoniker": "src\\components\\StatusPill.tsx",
@@ -204,7 +267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "TiltCard.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\TiltCard.tsx",
               "RelativeDocumentMoniker": "src\\components\\TiltCard.tsx",
@@ -216,32 +279,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Footer.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\Footer.tsx",
               "RelativeDocumentMoniker": "src\\components\\Footer.tsx",
               "ToolTip": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\Footer.tsx",
               "RelativeToolTip": "src\\components\\Footer.tsx",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAEUAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
               "WhenOpened": "2026-07-20T10:39:11.018Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Navbar.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\Navbar.tsx",
               "RelativeDocumentMoniker": "src\\components\\Navbar.tsx",
               "ToolTip": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\components\\Navbar.tsx",
               "RelativeToolTip": "src\\components\\Navbar.tsx",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAMwDcAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwAkAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
               "WhenOpened": "2026-07-20T10:37:32.185Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "App.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\App.tsx",
               "RelativeDocumentMoniker": "src\\App.tsx",
@@ -253,7 +316,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 7,
               "Title": "main.tsx",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\src\\main.tsx",
               "RelativeDocumentMoniker": "src\\main.tsx",
@@ -265,7 +328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 9,
               "Title": "vite.config.ts",
               "DocumentMoniker": "C:\\Users\\there\\Desktop\\Strona internetowa\\vite.config.ts",
               "RelativeDocumentMoniker": "vite.config.ts",

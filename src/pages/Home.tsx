@@ -140,7 +140,7 @@ function Bento() {
           eyebrow="O SNX Service"
           title={
             <>
-              Studiu, które łączy <span className="text-gradient-neon">technologię</span> z
+              Studio, które łączy <span className="text-gradient-neon">technologię</span> z
               designem społeczności.
             </>
           }
