@@ -14,7 +14,7 @@ import SectionHeading from '../components/SectionHeading';
 import { supabase } from '../lib/supabase';
 
 const serverTypes = ['Społeczność', 'Marka / Firma', 'Twórca', 'Inne'];
-const budgets = ['< Do 200 zł', '200 - 500 zł', '500 – 1000 zł', '1000+ zł'];
+const budgets = ['< Do 50zł', 'Do 90zł', '100 - 250zł', '250 - 500zł', '500 - 1000zł', 'Elastyczny budżet'];
 const moduleOptions = [
   'Moderacja',
   'Tickety',
@@ -165,7 +165,7 @@ export default function Contact() {
                 </div>
                 <div className="sm:col-span-2">
                   <label className="mb-1.5 block text-xs font-medium text-white/60">
-                    Budżet
+                    Pakiet
                   </label>
                   <div className="flex flex-wrap gap-2">
                     {budgets.map((b) => (
